@@ -136,7 +136,7 @@
     $id('articleBody').innerHTML=inlineArticle(article.body,entries);
     setPanel('translationPanel',false,false);setPanel('vocabularyPanel',false,false);
     setButton('translationToggle',false);setButton('vocabularyToggle',false);syncTranslation();
-    $id('translationPanel').innerHTML=valid?`<h3>${e(lang==='en'?'Traditional Chinese Translation':'繁體中文逐段翻譯')}</h3>${tr.map((p,i)=>`<p><span class="study-note">${lang==='en'?'Paragraph':'第'} ${i+1}${lang==='en'?'':' 段'}：</span>${e(p)}</p>`).join('')}`:`<p class="study-note">${e(CadetI18n.t('notTranslated'))}</p>`;
+    $id('translationPanel').innerHTML=valid?tr.map((p,i)=>`<p><span class="study-note">${lang==='en'?'Paragraph':'第'} ${i+1}${lang==='en'?'':' 段'}：</span>${e(p)}</p>`).join(''):`<p class="study-note">${e(CadetI18n.t('notTranslated'))}</p>`;
     $id('vocabularyPanel').innerHTML=`<div class="vocab-heading"><h3>${e(CadetI18n.t('keyVocab'))} (${entries.length})</h3>`+
       `<span class="vocab-legend"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>${e(text('Aviation terms · Click for details','航空術語 · 點擊查看詳解'))}</span></div>`+
       `<div class="magazine-vocab">${entries.map((v,i)=>{

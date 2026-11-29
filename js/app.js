@@ -42,12 +42,12 @@ $('paper').addEventListener('click', (event) => {
     panel.hidden = !isOpening;
     nestedToggle.setAttribute('aria-expanded', String(isOpening));
 
-    const panelName = panel.id.includes('pron-')
-      ? 'Pronunciation & Context'
-      : 'Understand the Instructions';
-    const action = isOpening ? 'Show' : 'Hide';
-    nestedToggle.setAttribute('aria-label', `${action} ${panelName}`);
-    nestedToggle.title = `${action} ${panelName}`;
+    const labelKey = panel.id.includes('pron-')
+      ? (isOpening ? 'hidePronunciationContext' : 'showPronunciationContext')
+      : (isOpening ? 'hideUnderstandInstructions' : 'showUnderstandInstructions');
+    const label = CadetI18n.t(labelKey);
+    nestedToggle.setAttribute('aria-label', label);
+    nestedToggle.title = label;
     return;
   }
 
