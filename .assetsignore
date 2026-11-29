@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+.DS_Store
+node_modules
+tests
+scripts
+schemas
+data/article-library
+*.md
+package.json
+package-lock.json
+playwright.config.js
+layout-desktop.png
+wrangler.jsonc
