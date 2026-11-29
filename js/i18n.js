@@ -2,7 +2,6 @@
 window.CadetI18n = (() => {
   const strings = {
     'zh-TW': {
-      subtitle: '培訓機師面試練習',
       articleLength: '文章長度',
       difficulty: 'ATC 難度',
       generate: '產生題目',
@@ -27,12 +26,22 @@ window.CadetI18n = (() => {
       copyBlocked: '瀏覽器阻擋複製；請改用列印或手動選取。',
       error: '出題失敗：',
       words: '字',
+      curatedArticle: '精選文章',
       keyVocab: '重點單字',
+      pronunciationContext: '發音與情境',
+      howToSayReadback: '複誦念法',
+      flightContext: '飛行情境',
+      originalTransmissionPronunciation: '原始通話念法',
+      understandInstructions: '理解指令',
+      spokenNumbers: '數字念法',
+      showPronunciationContext: '顯示發音與情境',
+      hidePronunciationContext: '隱藏發音與情境',
+      showUnderstandInstructions: '顯示指令解析',
+      hideUnderstandInstructions: '隱藏指令解析',
       notTranslated: '這篇文章尚未完成逐段中文翻譯。英文原文仍可閱讀，文中的單字查詢仍可使用。',
       noVocab: '目前尚無匹配的精選單字。'
     },
     en: {
-      subtitle: 'Pilot Interview Preparation',
       articleLength: 'Article Length',
       difficulty: 'ATC Difficulty',
       generate: 'Generate',
@@ -57,7 +66,18 @@ window.CadetI18n = (() => {
       copyBlocked: 'Copy was blocked by your browser. Use Print or select the text manually.',
       error: 'Unable to generate the practice paper: ',
       words: 'words',
+      curatedArticle: 'Curated article',
       keyVocab: 'Key Vocabulary',
+      pronunciationContext: 'Pronunciation & Context',
+      howToSayReadback: 'How to say the readback',
+      flightContext: 'Flight context',
+      originalTransmissionPronunciation: 'Original transmission pronunciation',
+      understandInstructions: 'Understand the Instructions',
+      spokenNumbers: 'Spoken numbers',
+      showPronunciationContext: 'Show Pronunciation & Context',
+      hidePronunciationContext: 'Hide Pronunciation & Context',
+      showUnderstandInstructions: 'Show Understand the Instructions',
+      hideUnderstandInstructions: 'Hide Understand the Instructions',
       notTranslated: 'A reviewed Chinese translation is not available for this article yet. The original English text and in-article word lookups remain available.',
       noVocab: 'No curated vocabulary matches this article yet.'
     }

@@ -369,7 +369,7 @@
           <div class="atc-explain-item">
             <strong>${escapeText(item.text)}</strong>
             <p>${escapeText(item.meaning)}</p>
-            <p class="atc-reading-mini">Spoken numbers: ${escapeText(item.pronunciation)}</p>
+            <p class="atc-reading-mini">${escapeText(CadetI18n.t('spokenNumbers'))}: ${escapeText(item.pronunciation)}</p>
             ${isChinese ? `<p class="atc-zh-note">${escapeText(fieldChinese(item.text))}</p>` : ''}
           </div>
         </li>`)
@@ -379,28 +379,28 @@
       <div class="readback-main">${escapeText(scenario.readback)}</div>
       <div class="atc-subdetail">
         <div class="atc-subdetail-heading">
-          <span>Pronunciation &amp; Context</span>
+          <span>${escapeText(CadetI18n.t('pronunciationContext'))}</span>
           <button type="button" class="atc-chevron-control atc-extra-toggle"
-            aria-label="Show Pronunciation & Context"
-            title="Show Pronunciation & Context"
+            aria-label="${escapeText(CadetI18n.t('showPronunciationContext'))}"
+            title="${escapeText(CadetI18n.t('showPronunciationContext'))}"
             aria-expanded="false" aria-controls="atc-pron-${index}">${chevron}</button>
         </div>
         <div class="atc-subdetail-body" id="atc-pron-${index}" hidden>
-          <div class="mini-heading">How to say the readback</div>
+          <div class="mini-heading">${escapeText(CadetI18n.t('howToSayReadback'))}</div>
           <p>${escapeText(radioReading(scenario.readback))}</p>
-          <div class="mini-heading">Flight context</div>
+          <div class="mini-heading">${escapeText(CadetI18n.t('flightContext'))}</div>
           <p>${escapeText(phaseDescriptions[phase] || phaseDescriptions.enroute)}</p>
           ${isChinese ? `<p class="atc-zh-note">${escapeText(phaseChinese[phase] || phaseChinese.enroute)}</p>` : ''}
-          <div class="mini-heading">Original transmission pronunciation</div>
+          <div class="mini-heading">${escapeText(CadetI18n.t('originalTransmissionPronunciation'))}</div>
           <p>${escapeText(radioReading(scenario.spoken))}</p>
         </div>
       </div>
       <div class="atc-subdetail">
         <div class="atc-subdetail-heading">
-          <span>Understand the Instructions</span>
+          <span>${escapeText(CadetI18n.t('understandInstructions'))}</span>
           <button type="button" class="atc-chevron-control atc-extra-toggle"
-            aria-label="Show Understand the Instructions"
-            title="Show Understand the Instructions"
+            aria-label="${escapeText(CadetI18n.t('showUnderstandInstructions'))}"
+            title="${escapeText(CadetI18n.t('showUnderstandInstructions'))}"
             aria-expanded="false" aria-controls="atc-instructions-${index}">${chevron}</button>
         </div>
         <div class="atc-subdetail-body" id="atc-instructions-${index}" hidden>

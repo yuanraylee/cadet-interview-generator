@@ -97,7 +97,7 @@ function displayPaper(paper) {
     </div>`;
 
   $('articleCategory').textContent =
-    `${paper.article.category} · ${paper.article.words} words · Curated article`;
+    `${paper.article.category} · ${CadetI18n.t('curatedArticle')}`;
   $('articleTitle').textContent = paper.article.title;
   $('articleBody').innerHTML = paragraphs(paper.article.body);
   $('articleSource').textContent = paper.article.source || CadetI18n.t('source');
@@ -116,5 +116,6 @@ function displayPaper(paper) {
     { dateStyle: 'medium', timeStyle: 'short' }
   ).format(new Date());
   $('paperMode').textContent = 'Offline article';
-  $('showLength').textContent = `${paper.article.words} words`;
+  $('showLength').textContent =
+    `${paper.article.words} ${CadetI18n.t('words')}`;
 }

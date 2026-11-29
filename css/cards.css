@@ -331,7 +331,7 @@ select:hover,.secondary:hover {
   padding:18px 19px 18px 52px;
   margin:0 0 10px;
   position:relative;
-  font-size:14px;
+  font-size:15px;
   line-height:1.7
 }
 .question-list li:last-child {
@@ -361,7 +361,7 @@ select:hover,.secondary:hover {
   color:#414141;
   margin-top:13px;
   padding:13px;
-  font-size:12px
+  font-size:13px
 }
 .smallNote {
   order:5;
@@ -415,10 +415,13 @@ footer a {
     margin:0
   }
   .article-body {
-    font-size:14.5px;
+    font-size:14px;
     line-height:1.85
   }
   .atcText {
+    font-size:14px
+  }
+  .question-list li {
     font-size:14px
   }
   .number strong {
