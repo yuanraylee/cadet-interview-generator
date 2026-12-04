@@ -13,3 +13,12 @@ package-lock.json
 playwright.config.js
 layout-desktop.png
 wrangler.jsonc
+# Environment variables
+.env*
+.dev.vars*
+
+# Supabase
+supabase/
+
+# Cloudflare local files
+.wrangler/

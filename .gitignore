@@ -6,3 +6,19 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Environment variables
+.env*
+.dev.vars*
+!.env.example
+!.dev.vars.example
+
+# Supabase local files
+supabase/.temp/
+supabase/.branches/
+
+# Cloudflare local files
+.wrangler/
+
+# macOS
+.DS_Store

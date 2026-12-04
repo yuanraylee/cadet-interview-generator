@@ -8,7 +8,13 @@ Open `index.html` in a browser, or open the project folder in VS Code and start 
 
 ## Run the checks
 
-Node.js is required for the checks and article-bank builder. From the project root:
+Node.js is required for the checks and article-bank builder. Install the locked dependencies from the project root:
+
+```bash
+npm ci
+```
+
+Then run the checks:
 
 ```bash
 npm test
@@ -49,9 +55,18 @@ npm run articles:build
 | `tests/` | Node-based ATC and pronunciation checks |
 | `ATC_DIFFICULTY_RULES.md` | Difficulty counts and validation scope |
 | `PRONUNCIATION_RULES.md` | Pronunciation rules, sources, and limits |
+| `docs/ARCHITECTURE.md` | Current application architecture and migration direction |
+| `docs/SUPABASE_SETUP.md` | Supabase CLI setup, PostgreSQL connection, and security verification scope |
+| `supabase/` | Supabase CLI project configuration; no application schema or migrations are currently defined |
+| `wrangler.jsonc` | Cloudflare static asset deployment configuration |
+| `.assetsignore` | Files excluded from Cloudflare static asset deployment |
 | `CHANGELOG.md` | Notable project changes |
 
 Scripts in `index.html` use classic browser globals, so their order matters. Keep data files before the code that reads them, and generators before the UI and application entry point.
+
+## Supabase Development Setup
+
+The Supabase CLI and local configuration are prepared for development, but the website does not currently use Supabase as a runtime data source. See [Supabase 設定與連線指南](docs/SUPABASE_SETUP.md) for CLI login and project linking, VS Code PostgreSQL connection, and credential handling.
 
 ## Update the article library
 

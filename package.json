@@ -26,6 +26,7 @@
   "homepage": "https://github.com/yuanraylee/cadet-interview-generator#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.10"
+    "@types/node": "^26.6.10",
+    "supabase": "^3.4.0"
   }
 }
